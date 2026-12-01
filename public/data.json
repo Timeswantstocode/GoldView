@@ -12916,56 +12916,56 @@
         "verified": true
     },
     {
-        "date": "2026-12-01 01:04",
-        "gold": 249100,
-        "tejabi": 246600,
-        "silver": 3250,
-        "usd": 147.88,
+        "date": "2026-12-01 11:25",
+        "gold": 244000,
+        "tejabi": 241600,
+        "silver": 3160,
+        "usd": 147.57,
         "currencies": [
             {
                 "code": "USD",
-                "buy": 148.49,
-                "sell": 149.09,
+                "buy": 147.39,
+                "sell": 147.99,
                 "unit": 1
             },
             {
                 "code": "GBP",
-                "buy": 194.51,
-                "sell": 195.29,
+                "buy": 192.52,
+                "sell": 193.3,
                 "unit": 1
             },
             {
                 "code": "AUD",
-                "buy": 98.72,
-                "sell": 99.12,
+                "buy": 97.46,
+                "sell": 97.86,
                 "unit": 1
             },
             {
                 "code": "JPY",
-                "buy": 9.31,
-                "sell": 9.34,
+                "buy": 9.23,
+                "sell": 9.26,
                 "unit": 10
             },
             {
                 "code": "KRW",
-                "buy": 11.14,
-                "sell": 11.18,
+                "buy": 11.1,
+                "sell": 11.14,
                 "unit": 100
             },
             {
                 "code": "AED",
-                "buy": 40.43,
-                "sell": 40.59,
+                "buy": 40.13,
+                "sell": 40.29,
                 "unit": 1
             },
             {
                 "code": "EUR",
-                "buy": 162.37,
-                "sell": 163.03,
+                "buy": 160.61,
+                "sell": 161.26,
                 "unit": 1
             }
         ],
-        "source": "FENEGOSIDA / Calculated",
-        "verified": false
+        "source": "FENEGOSIDA / Ashesh (Tejabi)",
+        "verified": true
     }
 ]
