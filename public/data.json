@@ -13181,12 +13181,55 @@
         "verified": true
     },
     {
-        "date": "2026-12-06 11:26",
+        "date": "2026-12-06 21:23",
         "gold": 257200,
         "tejabi": 254600,
         "silver": 3395,
         "usd": 148.69,
-        "currencies": [],
+        "currencies": [
+            {
+                "code": "USD",
+                "buy": 148.46,
+                "sell": 149.06,
+                "unit": 1
+            },
+            {
+                "code": "GBP",
+                "buy": 191.85,
+                "sell": 192.62,
+                "unit": 1
+            },
+            {
+                "code": "AUD",
+                "buy": 97.35,
+                "sell": 97.75,
+                "unit": 1
+            },
+            {
+                "code": "JPY",
+                "buy": 9.22,
+                "sell": 9.25,
+                "unit": 10
+            },
+            {
+                "code": "KRW",
+                "buy": 11.22,
+                "sell": 11.27,
+                "unit": 100
+            },
+            {
+                "code": "AED",
+                "buy": 40.42,
+                "sell": 40.58,
+                "unit": 1
+            },
+            {
+                "code": "EUR",
+                "buy": 160.4,
+                "sell": 161.04,
+                "unit": 1
+            }
+        ],
         "source": "FENEGOSIDA / Ashesh (Tejabi)",
         "verified": true
     }
