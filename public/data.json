@@ -13232,5 +13232,15 @@
         ],
         "source": "FENEGOSIDA / Ashesh (Tejabi)",
         "verified": true
+    },
+    {
+        "date": "2026-12-07 11:25",
+        "gold": 254500,
+        "tejabi": 252000,
+        "silver": 3350,
+        "usd": 148.47,
+        "currencies": [],
+        "source": "FENEGOSIDA / Ashesh (Tejabi)",
+        "verified": true
     }
 ]
