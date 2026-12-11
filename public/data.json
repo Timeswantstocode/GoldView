@@ -13360,52 +13360,52 @@
         "verified": true
     },
     {
-        "date": "2026-12-11 04:24",
-        "gold": 255700,
-        "tejabi": 253100,
-        "silver": 3335,
-        "usd": 148.29,
+        "date": "2026-12-11 11:25",
+        "gold": 248400,
+        "tejabi": 245900,
+        "silver": 3135,
+        "usd": 148.22,
         "currencies": [
             {
                 "code": "USD",
-                "buy": 147.76,
-                "sell": 148.36,
+                "buy": 148.13,
+                "sell": 148.73,
                 "unit": 1
             },
             {
                 "code": "GBP",
-                "buy": 192.45,
-                "sell": 193.23,
+                "buy": 193.07,
+                "sell": 193.85,
                 "unit": 1
             },
             {
                 "code": "AUD",
-                "buy": 97.34,
-                "sell": 97.73,
+                "buy": 97.53,
+                "sell": 97.92,
                 "unit": 1
             },
             {
                 "code": "JPY",
-                "buy": 9.17,
-                "sell": 9.2,
+                "buy": 9.2,
+                "sell": 9.23,
                 "unit": 10
             },
             {
                 "code": "KRW",
-                "buy": 11.19,
-                "sell": 11.23,
+                "buy": 11.21,
+                "sell": 11.26,
                 "unit": 100
             },
             {
                 "code": "AED",
-                "buy": 40.23,
-                "sell": 40.39,
+                "buy": 40.33,
+                "sell": 40.49,
                 "unit": 1
             },
             {
                 "code": "EUR",
-                "buy": 160.59,
-                "sell": 161.24,
+                "buy": 160.96,
+                "sell": 161.61,
                 "unit": 1
             }
         ],
